@@ -6,7 +6,7 @@
 
 Opposite signs of vorticity separate on alternating sides of the cylinder. Tracking a patch over several frames shows how the two shear layers feed the wake.
 
-[Technical study, portfolio pages 21–22](study.pdf) · [Frame index and checksums](frames.csv)
+[Portfolio pages 37–39](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf#page=37) · [Standalone study](study.pdf) · [Frame index and checksums](frames.csv)
 
 ![Cylinder wake | Vorticity and vortex shedding](assets/w24.png)
 
