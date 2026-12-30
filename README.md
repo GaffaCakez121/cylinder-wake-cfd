@@ -1,4 +1,8 @@
-# Cylinder wake | Vorticity and vortex shedding
+# Vortex shedding behind a cylinder
+
+<!-- navigation -->
+[Interactive case study](https://javidgaffar.com/#wake) · [Full portfolio PDF](https://javidgaffar.com/Javid-Gaffar-Engineering-Portfolio.pdf) · [All eight projects](https://github.com/javidgaffar)
+<!-- /navigation -->
 
 Opposite signs of vorticity separate on alternating sides of the cylinder. Tracking a patch over several frames shows how the two shear layers feed the wake.
 
